@@ -1,1 +1,1 @@
-{"version":"4.2.1","notes":"BPM detection now listens all the time and follows a new track faster."}
+{"version":"4.2.2","notes":"A nudge no longer changes the detected BPM. More accurate tempo."}
