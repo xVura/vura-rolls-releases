@@ -1,1 +1,1 @@
-{"version":"4.1.3","notes":"Hold Sampler + a sample removes it. Overdub off keeps the loop. Hold Sampler + Overdub clears all."}
+{"version":"4.2.0","notes":"Auto BPM from audio: Advanced > Tempo > Audio input."}
