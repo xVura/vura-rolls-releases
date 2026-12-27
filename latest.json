@@ -1,1 +1,1 @@
-{"version":"4.2.0","notes":"Auto BPM from audio: Advanced > Tempo > Audio input."}
+{"version":"4.2.1","notes":"BPM detection now listens all the time and follows a new track faster."}
